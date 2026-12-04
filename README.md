@@ -6,7 +6,7 @@
 
 ### Projects
 
-- **[Lumi: Sleep Pledge](https://sleeppledge.com)** · An iOS and Android app that helps people stick to a sleep schedule instead of doomscrolling.
+- **[SleepPledge](https://sleeppledge.com)** · An iOS and Android app that helps people stick to a sleep schedule instead of doomscrolling.
 - **[Maxis Eventtipps](https://maxihuang.com)** · My handpicked guide to tech events, hackathons, and student opportunities in Munich.
 - **[PiCar-X dashboard](https://github.com/maxihuang123-svg/picarx-hackathon)** · Public code for a Raspberry Pi robot dashboard with manual driving, live video, and voice features.
 
