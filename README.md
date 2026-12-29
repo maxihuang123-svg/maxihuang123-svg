@@ -10,6 +10,11 @@ I study Electrical Engineering and Information Technology at TUM.
 
 ### Open source
 
+| [Go2 Explorer](https://github.com/maxihuang123-svg/go2-explorer) | [Room Layout](https://github.com/maxihuang123-svg/room-layout) |
+| :--- | :--- |
+| [![Unitree Go2 robot in the interactive 3D field guide](https://raw.githubusercontent.com/maxihuang123-svg/go2-explorer/main/docs/explorer.png)](https://maxihuang123-svg.github.io/go2-explorer/) | [![Workshop tables and furniture in the 3D room planner](https://raw.githubusercontent.com/maxihuang123-svg/room-layout/main/docs/studio.png)](https://maxihuang123-svg.github.io/room-layout/) |
+| [Explore 11 robot systems](https://maxihuang123-svg.github.io/go2-explorer/) and see what the sensors cover. | [Design a workshop](https://maxihuang123-svg.github.io/room-layout/), walk through it and export the 3D model. |
+
 | [Cube Lab](https://github.com/maxihuang123-svg/cube-lab) | [Synthesis Scenes](https://github.com/maxihuang123-svg/synthesis-scenes) |
 | :--- | :--- |
 | [![A four-move puzzle in Cube Lab](https://raw.githubusercontent.com/maxihuang123-svg/cube-lab/main/docs/puzzle.png)](https://maxihuang123-svg.github.io/cube-lab/) | [![Chrome waves rendered with Python and NumPy](https://raw.githubusercontent.com/maxihuang123-svg/synthesis-scenes/main/docs/liquid.webp)](https://github.com/maxihuang123-svg/synthesis-scenes) |
@@ -18,6 +23,7 @@ I study Electrical Engineering and Information Technology at TUM.
 - **[Sideview](https://github.com/maxihuang123-svg/sideview)** · See how an AI coding agent changes your app as it works.
 - **[Motion Lab](https://github.com/maxihuang123-svg/motion-lab)** · Build a webcam-controlled game or [play Star Sprout](https://maxihuang123-svg.github.io/motion-lab/) with your arrow keys.
 - **[Event Diff](https://github.com/maxihuang123-svg/event-diff)** · [Compare two event lists](https://maxihuang123-svg.github.io/event-diff/) to catch duplicates and changed dates.
+- **[Screen Time Widget](https://github.com/maxihuang123-svg/screen-time-widget)** · See today’s screen time on your Android home screen. [Download the APK](https://github.com/maxihuang123-svg/screen-time-widget/releases/latest) and try it with sample data.
 - **[PiCar-X dashboard](https://github.com/maxihuang123-svg/picarx-hackathon)** · Drive a Raspberry Pi robot, watch its live camera and talk through it. [Watch the demo](https://youtu.be/1ApsRiIdTs0).
 
 ### Apps and community
