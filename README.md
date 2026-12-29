@@ -16,6 +16,7 @@ I study Electrical Engineering and Information Technology at TUM.
 | [Solve a cube in four moves](https://maxihuang123-svg.github.io/cube-lab/) or try a photo of your own. | [Render five worlds](https://github.com/maxihuang123-svg/synthesis-scenes#render-a-frame) with Python, NumPy and a CPU. |
 
 - **[Sideview](https://github.com/maxihuang123-svg/sideview)** · See how an AI coding agent changes your app as it works.
+- **[Motion Lab](https://github.com/maxihuang123-svg/motion-lab)** · Build a webcam-controlled game or [play Star Sprout](https://maxihuang123-svg.github.io/motion-lab/) with your arrow keys.
 - **[Event Diff](https://github.com/maxihuang123-svg/event-diff)** · [Compare two event lists](https://maxihuang123-svg.github.io/event-diff/) to catch duplicates and changed dates.
 - **[PiCar-X dashboard](https://github.com/maxihuang123-svg/picarx-hackathon)** · Drive a Raspberry Pi robot, watch its live camera and talk through it. [Watch the demo](https://youtu.be/1ApsRiIdTs0).
 
