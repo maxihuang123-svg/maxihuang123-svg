@@ -13,7 +13,7 @@ I study Electrical Engineering and Information Technology at TUM.
 | [Go2 Explorer](https://github.com/maxihuang123-svg/go2-explorer) | [Room Layout](https://github.com/maxihuang123-svg/room-layout) |
 | :--- | :--- |
 | [![Unitree Go2 robot in the interactive 3D field guide](https://raw.githubusercontent.com/maxihuang123-svg/go2-explorer/main/docs/explorer.png)](https://maxihuang123-svg.github.io/go2-explorer/) | [![Workshop tables and furniture in the 3D room planner](https://raw.githubusercontent.com/maxihuang123-svg/room-layout/main/docs/studio.png)](https://maxihuang123-svg.github.io/room-layout/) |
-| [Explore 11 robot systems](https://maxihuang123-svg.github.io/go2-explorer/) and see what the sensors cover. | [Design a workshop](https://maxihuang123-svg.github.io/room-layout/), walk through it and export the 3D model. |
+| [Explore 11 robot systems](https://maxihuang123-svg.github.io/go2-explorer/) or [take the field quiz](https://maxihuang123-svg.github.io/go2-explorer/#quiz). | [Design a workshop](https://maxihuang123-svg.github.io/room-layout/), share a link or print the floor plan. |
 
 | [Cube Lab](https://github.com/maxihuang123-svg/cube-lab) | [Synthesis Scenes](https://github.com/maxihuang123-svg/synthesis-scenes) |
 | :--- | :--- |
