@@ -10,6 +10,11 @@ I study Electrical Engineering and Information Technology at TUM.
 
 ### Open source
 
+| [Voxel Terrain](https://github.com/maxihuang123-svg/voxel-terrain) | [Hands-Free Scroll](https://github.com/maxihuang123-svg/hands-free-scroll) |
+| :--- | :--- |
+| [![A tiny alpine landscape with snowy peaks, pine trees and a winding lake](https://raw.githubusercontent.com/maxihuang123-svg/voxel-terrain/main/docs/studio.png)](https://maxihuang123-svg.github.io/voxel-terrain/) | [![An illustrated reader with controls for scrolling by nodding or looking down](https://raw.githubusercontent.com/maxihuang123-svg/hands-free-scroll/main/docs/reader.png)](https://maxihuang123-svg.github.io/hands-free-scroll/) |
+| [Grow a landscape from a seed](https://maxihuang123-svg.github.io/voxel-terrain/) and export it as a 3D model. | [Turn the page with a nod](https://maxihuang123-svg.github.io/hands-free-scroll/) or try the arrows without a camera. |
+
 | [Go2 Explorer](https://github.com/maxihuang123-svg/go2-explorer) | [Room Layout](https://github.com/maxihuang123-svg/room-layout) |
 | :--- | :--- |
 | [![Unitree Go2 robot in the interactive 3D field guide](https://raw.githubusercontent.com/maxihuang123-svg/go2-explorer/main/docs/explorer.png)](https://maxihuang123-svg.github.io/go2-explorer/) | [![Workshop tables and furniture in the 3D room planner](https://raw.githubusercontent.com/maxihuang123-svg/room-layout/main/docs/studio.png)](https://maxihuang123-svg.github.io/room-layout/) |
